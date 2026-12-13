@@ -1,5 +1,5 @@
 print("AI DATASET TAG ORGANIZER")
-print("------------------------")
+print("-----------------------")
 
 # Get tags from the user
 dataset1_input = input(
