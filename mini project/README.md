@@ -1,4 +1,4 @@
-# Day 11 - Python Functions (Part 1)
+# Python Functions (Part 1)
 
 ## Learning Goals
 - Understand Python functions.
@@ -32,4 +32,4 @@ Student Grade Calculator using Functions
 python student_grade_calculator.py
 
 ## Status
-Day 11 - Completed
+Completed
