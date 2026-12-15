@@ -1,4 +1,7 @@
+
 # Python Functions (Part 1)
+ Python Functions (Part 1)
+
 
 ## Learning Goals
 - Understand Python functions.
@@ -30,6 +33,3 @@ Student Grade Calculator using Functions
 ## How to Run
 
 python student_grade_calculator.py
-
-## Status
-Completed

@@ -32,7 +32,7 @@ Features
 
 How to Run
 
-python ai_dataset_analyzer.py
+python ai_dataset_analyzer2.py
 
 Concepts Used
 
