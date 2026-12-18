@@ -1,0 +1,11 @@
+[
+    {
+        "book_id": "2rdtt2",
+        "title": "python",
+        "author": "jhon",
+        "available": true,
+        "borrower": null,
+        "borrow_date": null,
+        "due_date": null
+    }
+]
