@@ -1,0 +1,30 @@
+SMART E-COMMERCE EDA REPORT
+===========================
+
+Total orders: 10
+Total revenue: Rs. 289900
+Average order revenue: Rs. 28990.00
+
+CATEGORY-WISE REVENUE
+Category
+Accessories     19900
+Electronics    270000
+Name: Revenue, dtype: int64
+
+CITY-WISE REVENUE
+City
+Bangalore     15300
+Chennai       39600
+Hyderabad    125000
+Mumbai       110000
+Name: Revenue, dtype: int64
+
+PRODUCT QUANTITY
+Product
+Headphones    4
+Keyboard      7
+Laptop        3
+Mobile        3
+Monitor       5
+Mouse         7
+Name: Quantity, dtype: int64

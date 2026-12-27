@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Quantity,Price,City
+101,Laptop,Electronics,2,50000,Hyderabad
+102,Mouse,Accessories,5,500,Bangalore
+103,Keyboard,Accessories,3,1200,Chennai
+104,Monitor,Electronics,2,12000,Hyderabad
+105,Laptop,Electronics,1,50000,Mumbai
+106,Headphones,Accessories,4,2000,Bangalore
+107,Monitor,Electronics,3,12000,Chennai
+108,Mouse,Accessories,2,500,Hyderabad
+109,Mobile,Electronics,3,20000,Mumbai
+110,Keyboard,Accessories,4,1200,Bangalore
