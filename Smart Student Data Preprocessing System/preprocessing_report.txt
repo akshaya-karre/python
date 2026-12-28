@@ -1,0 +1,32 @@
+STUDENT DATA PREPROCESSING REPORT
+=================================
+
+Original records: 20
+Training records: 15
+Testing records: 5
+
+Processed training data:
+ num__Study_Hours  num__Attendance  num__Previous_Score  cat__City_Bangalore  cat__City_Chennai  cat__City_Hyderabad  cat__Study_Method_Offline  cat__Study_Method_Online Result
+         0.707107         0.396036             0.791602                  0.0                1.0                  0.0                        1.0                       0.0   Pass
+        -1.649916        -2.154702            -1.944349                  0.0                1.0                  0.0                        1.0                       0.0   Fail
+        -0.235702         0.194662            -0.029183                  0.0                0.0                  1.0                        0.0                       1.0   Pass
+         0.707107         0.865908             0.901040                  0.0                1.0                  0.0                        1.0                       0.0   Pass
+         0.000000        -0.140962            -0.302779                  0.0                1.0                  0.0                        0.0                       1.0   Pass
+         0.707107         0.664534             0.682164                  1.0                0.0                  0.0                        0.0                       1.0   Pass
+        -1.649916        -1.819079            -1.670754                  0.0                1.0                  0.0                        1.0                       0.0   Fail
+        -1.178511        -1.147832            -1.123564                  1.0                0.0                  0.0                        0.0                       1.0   Fail
+         1.178511         0.933033             1.010478                  1.0                0.0                  0.0                        1.0                       0.0   Pass
+         1.178511         1.067282             1.119916                  0.0                0.0                  1.0                        1.0                       0.0   Pass
+        -0.235702         0.530285             0.518007                  0.0                0.0                  1.0                        0.0                       1.0   Pass
+         0.235702        -0.006712             0.244412                  0.0                0.0                  1.0                        1.0                       0.0   Pass
+         1.649916         1.134407             1.229354                  1.0                0.0                  0.0                        0.0                       1.0   Pass
+        -0.707107         0.295349            -0.849969                  1.0                0.0                  0.0                        1.0                       0.0   Fail
+        -0.707107        -0.812209            -0.576374                  0.0                1.0                  0.0                        0.0                       1.0   Fail
+
+Processed testing data:
+ num__Study_Hours  num__Attendance  num__Previous_Score  cat__City_Bangalore  cat__City_Chennai  cat__City_Hyderabad  cat__Study_Method_Offline  cat__Study_Method_Online Result
+        -1.178511        -1.483455            -1.397159                  1.0                0.0                  0.0                        0.0                       1.0   Fail
+        -0.707107        -0.677959            -0.740531                  0.0                0.0                  1.0                        1.0                       0.0   Fail
+         0.235702         0.194662             0.134974                  0.0                0.0                  1.0                        0.0                       1.0   Pass
+         0.235702         0.463160             0.463288                  0.0                1.0                  0.0                        0.0                       1.0   Pass
+        -0.235702        -0.476585             0.244412                  0.0                0.0                  1.0                        1.0                       0.0   Pass
