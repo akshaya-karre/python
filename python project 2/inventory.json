@@ -1,0 +1,10 @@
+[
+    {
+        "id": "pop101",
+        "name": "mouse",
+        "category": "electrical",
+        "price": 200.0,
+        "quantity": 100,
+        "added_on": "2026-12-29"
+    }
+]
