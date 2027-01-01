@@ -1,49 +1,59 @@
-🐍 Python Programming – Beginner to Advanced
 
-Welcome to my Python Programming Learning Repository!
+– Student Performance Prediction System
 
-I am a 3rd-year B.Tech Computer Science and Engineering (CSE) student. I created this repository to learn Python programming from absolute basics to advanced concepts through practical programs and projects.
+Project Overview
 
-🎯 Objectives
+A beginner-friendly Machine Learning project that uses student study hours, attendance and previous scores to predict a performance category.
 
-- Learn Python from scratch.
-- Understand programming fundamentals.
-- Practice Python programs regularly.
-- Improve logical thinking and problem-solving.
-- Build real-world Python projects.
+Features
 
-💻 First Python Program
+- Read student data using Pandas.
+- Separate features and labels.
+- Split data into training and testing sets.
+- Train a Logistic Regression model.
+- Calculate model accuracy.
+- Display a classification report.
+- Predict a new student's performance category.
 
-print("Hello, World!")
-print("Welcome to Python Programming")
+Project Structure
 
-Output
+Dprediction system
+│   ├── student_data.csv
+│   └── student_predictor.py
+├── requirements.txt
+├── .gitignore
+└── README.md
 
-Hello, World!
-Welcome to Python Programming
+Installation
 
-🛠️ Tools Used
+python -m venv .venv
 
-- Programming Language: Python
-- Code Editor: VS Code
-- Version Control: Git
-- Repository: GitHub
+Windows PowerShell:
 
-📈 My Learning Goals
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 
-- Practice Python consistently.
-- Write clean and readable code.
-- Complete Python programming exercises.
-- Develop practical projects.
-- Track my progress using GitHub commits.
+Run Project
 
-👩‍💻 About Me
+python "mini project/student_predictor.py"
 
-- Degree: B.Tech
-- Branch: Computer Science and Engineering
-- Year: 3rd Year
-- Learning: Python Programming
+Technologies Used
 
-One step at a time. One program at a time. One project at a time!
+- Python
+- Pandas
+- Scikit-learn
+- Logistic Regression
 
-⭐ Thank you for visiting my Python Programming Repository!
+Concepts Learned
+
+- Machine Learning fundamentals
+- Supervised learning
+- Features and labels
+- Classification
+- Training and testing
+- Model evaluation
+- Predictions
+
+Project Status
+
+completed– Student Performance Prediction System
